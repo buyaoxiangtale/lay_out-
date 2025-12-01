@@ -1,0 +1,22 @@
+{
+  "placements": [
+    {
+      "item_id": "Beaker1",
+      "surface_id": "table::top",
+      "position": {
+        "x": -10,
+        "y": -3.4981689453125,
+        "z": 99.92942810058597
+      }
+    },
+    {
+      "item_id": "Beaker2",
+      "surface_id": "table::top",
+      "position": {
+        "x": 10,
+        "y": -3.4981689453125,
+        "z": 99.92942810058597
+      }
+    }
+  ]
+}
